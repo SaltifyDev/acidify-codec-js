@@ -1,4 +1,4 @@
-# acidify-codec-js
+# @acidify/codec
 
 [LagrangeCodec](https://github.com/LagrangeDev/LagrangeCodec) 的 JavaScript 绑定，支持 Windows (x86 / x64)、macOS (x64 / arm64) 和 Linux (x64 / arm64)。
 
